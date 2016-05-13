@@ -13,3 +13,6 @@
 [[Stack Overflow: Starter on Wi-fi Permissions|http://stackoverflow.com/questions/6362314/wifi-connect-disconnect-listener]]
 
 [[Wifi Tutorial|http://www.tutorialspoint.com/android/android_wi_fi.htm]]
+
+###Battery Monitoring
+[[Monitoring the battery level|http://developer.android.com/training/monitoring-device-state/battery-monitoring.html]]
